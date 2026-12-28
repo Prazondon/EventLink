@@ -1,9 +1,36 @@
+# Python environments
 venv/
-.env
+.venv/
+env/
+
+# Python cache
 __pycache__/
-*.pyc
-# Frontend
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Frontend dependencies and build files
 node_modules/
 frontend/dist/
-.venv/
+
+# Database files
 *.db
+
+# Hugging Face models and cache
+.cache/
+models/
+*.safetensors
+*.bin
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local recommendation project backup and old nested repository
+Eventlink-Recommendation-backup/
+Eventlink-Recommendation/

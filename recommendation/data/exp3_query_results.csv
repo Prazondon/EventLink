@@ -1,0 +1,31 @@
+model,query,expected_relevant,top3_business_ids,precision_at_3,recall_at_3,reciprocal_rank,ndcg_at_3
+MiniLM-L6,Affordable wedding planner in Kathmandu,"[1, 21, 30]","[30, 1, 9]",0.6666666666666666,0.6666666666666666,1.0,0.7653606369886217
+MiniLM-L6,Wedding photography and videography in Kathmandu,"[2, 14]","[30, 8, 22]",0.0,0.0,0.25,0.0
+MiniLM-L6,Birthday decoration with balloons in Kathmandu,"[3, 16, 23]","[3, 16, 30]",0.6666666666666666,0.6666666666666666,1.0,0.7653606369886217
+MiniLM-L6,Destination wedding planner in Pokhara,"[4, 29]","[4, 29, 22]",0.6666666666666666,1.0,1.0,1.0
+MiniLM-L6,Wedding catering and buffet in Kathmandu,"[5, 12, 28]","[5, 30, 20]",0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+MiniLM-L6,DJ sound and lighting for a wedding reception,"[6, 15, 25]","[25, 6, 15]",1.0,1.0,1.0,1.0
+MiniLM-L6,Elegant floral wedding decorations,"[7, 18, 26]","[18, 7, 26]",1.0,1.0,1.0,1.0
+MiniLM-L6,Birthday event photographer in Kathmandu,"[8, 14]","[8, 1, 3]",0.3333333333333333,0.5,1.0,0.6131471927654584
+MiniLM-L6,Large wedding hall and banquet venue in Kathmandu,"[9, 17, 27]","[9, 30, 27]",0.6666666666666666,0.6666666666666666,1.0,0.7039180890341347
+MiniLM-L6,Children's birthday party planning and games,"[10, 16, 23]","[16, 10, 29]",0.6666666666666666,0.6666666666666666,1.0,0.7653606369886217
+MiniLM-L6,Corporate conference and seminar organizer,"[11, 19, 24]","[11, 24, 19]",1.0,1.0,1.0,1.0
+MiniLM-L6,Affordable wedding planning in Lalitpur,"[13, 21, 30]","[7, 13, 17]",0.3333333333333333,0.3333333333333333,0.5,0.2960819109658652
+MiniLM-L6,Outdoor wedding photography in Pokhara,"[4, 22, 29]","[22, 4, 18]",0.6666666666666666,0.6666666666666666,1.0,0.7653606369886217
+MiniLM-L6,Budget catering for a corporate lunch,"[5, 20, 28]","[20, 5, 12]",0.6666666666666666,0.6666666666666666,1.0,0.7653606369886217
+MiniLM-L6,Wedding stage decoration and lighting,"[7, 15, 18, 25]","[18, 25, 15]",1.0,0.75,1.0,1.0
+MiniLM-L3,Affordable wedding planner in Kathmandu,"[1, 21, 30]","[30, 1, 21]",1.0,1.0,1.0,1.0
+MiniLM-L3,Wedding photography and videography in Kathmandu,"[2, 14]","[8, 2, 14]",0.6666666666666666,1.0,0.5,0.6934264036172708
+MiniLM-L3,Birthday decoration with balloons in Kathmandu,"[3, 16, 23]","[3, 23, 16]",1.0,1.0,1.0,1.0
+MiniLM-L3,Destination wedding planner in Pokhara,"[4, 29]","[4, 30, 21]",0.3333333333333333,0.5,1.0,0.6131471927654584
+MiniLM-L3,Wedding catering and buffet in Kathmandu,"[5, 12, 28]","[5, 9, 12]",0.6666666666666666,0.6666666666666666,1.0,0.7039180890341347
+MiniLM-L3,DJ sound and lighting for a wedding reception,"[6, 15, 25]","[25, 6, 15]",1.0,1.0,1.0,1.0
+MiniLM-L3,Elegant floral wedding decorations,"[7, 18, 26]","[7, 21, 13]",0.3333333333333333,0.3333333333333333,1.0,0.46927872602275644
+MiniLM-L3,Birthday event photographer in Kathmandu,"[8, 14]","[8, 3, 1]",0.3333333333333333,0.5,1.0,0.6131471927654584
+MiniLM-L3,Large wedding hall and banquet venue in Kathmandu,"[9, 17, 27]","[9, 27, 1]",0.6666666666666666,0.6666666666666666,1.0,0.7653606369886217
+MiniLM-L3,Children's birthday party planning and games,"[10, 16, 23]","[23, 16, 10]",1.0,1.0,1.0,1.0
+MiniLM-L3,Corporate conference and seminar organizer,"[11, 19, 24]","[19, 11, 24]",1.0,1.0,1.0,1.0
+MiniLM-L3,Affordable wedding planning in Lalitpur,"[13, 21, 30]","[21, 13, 30]",1.0,1.0,1.0,1.0
+MiniLM-L3,Outdoor wedding photography in Pokhara,"[4, 22, 29]","[22, 4, 2]",0.6666666666666666,0.6666666666666666,1.0,0.7653606369886217
+MiniLM-L3,Budget catering for a corporate lunch,"[5, 20, 28]","[20, 5, 12]",0.6666666666666666,0.6666666666666666,1.0,0.7653606369886217
+MiniLM-L3,Wedding stage decoration and lighting,"[7, 15, 18, 25]","[18, 7, 21]",0.6666666666666666,0.5,1.0,0.7653606369886217
