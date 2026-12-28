@@ -1,0 +1,91 @@
+query_number,query,method,rank,business_id,business_name,category,location,budget_npr,score,is_relevant
+1,I need an affordable wedding planner in Kathmandu.,Semantic-only,1,30,Simple Celebrations,Wedding Planner,Kathmandu,35000,0.8798787593841553,1
+1,I need an affordable wedding planner in Kathmandu.,Semantic-only,2,1,Everest Events,Wedding Planner,Kathmandu,80000,0.8680164813995361,0
+1,I need an affordable wedding planner in Kathmandu.,Semantic-only,3,21,Sunrise Weddings,Wedding Planner,Bhaktapur,55000,0.845930278301239,0
+1,I need an affordable wedding planner in Kathmandu.,Structured-only,1,30,Simple Celebrations,Wedding Planner,Kathmandu,35000,1.0,1
+1,I need an affordable wedding planner in Kathmandu.,Structured-only,2,1,Everest Events,Wedding Planner,Kathmandu,80000,0.8875,0
+1,I need an affordable wedding planner in Kathmandu.,Structured-only,3,21,Sunrise Weddings,Wedding Planner,Bhaktapur,55000,0.7227272727272727,0
+1,I need an affordable wedding planner in Kathmandu.,Combined-hybrid,1,30,Simple Celebrations,Wedding Planner,Kathmandu,35000,0.9399393796920776,1
+1,I need an affordable wedding planner in Kathmandu.,Combined-hybrid,2,1,Everest Events,Wedding Planner,Kathmandu,80000,0.877758240699768,0
+1,I need an affordable wedding planner in Kathmandu.,Combined-hybrid,3,21,Sunrise Weddings,Wedding Planner,Bhaktapur,55000,0.7843287755142558,0
+2,I need wedding photography in Lalitpur.,Semantic-only,1,2,Pixel Photography,Photography,Lalitpur,25000,0.8863469362258911,1
+2,I need wedding photography in Lalitpur.,Semantic-only,2,14,Frame Perfect,Photography,Bhaktapur,30000,0.8411662578582764,0
+2,I need wedding photography in Lalitpur.,Semantic-only,3,21,Sunrise Weddings,Wedding Planner,Bhaktapur,55000,0.8097701072692871,0
+2,I need wedding photography in Lalitpur.,Structured-only,1,2,Pixel Photography,Photography,Lalitpur,25000,1.0,1
+2,I need wedding photography in Lalitpur.,Structured-only,2,22,Memories Studio,Photography,Pokhara,20000,0.75,0
+2,I need wedding photography in Lalitpur.,Structured-only,3,14,Frame Perfect,Photography,Bhaktapur,30000,0.75,0
+2,I need wedding photography in Lalitpur.,Combined-hybrid,1,2,Pixel Photography,Photography,Lalitpur,25000,0.9431734681129456,1
+2,I need wedding photography in Lalitpur.,Combined-hybrid,2,14,Frame Perfect,Photography,Bhaktapur,30000,0.7955831289291382,0
+2,I need wedding photography in Lalitpur.,Combined-hybrid,3,22,Memories Studio,Photography,Pokhara,20000,0.7702111005783081,0
+3,I need birthday decorations and balloons in Kathmandu.,Semantic-only,1,3,Party Planet,Event Decoration,Kathmandu,15000,0.8458662033081055,1
+3,I need birthday decorations and balloons in Kathmandu.,Semantic-only,2,23,Happy Faces,Birthday Planner,Bhaktapur,12000,0.7994710803031921,0
+3,I need birthday decorations and balloons in Kathmandu.,Semantic-only,3,16,Kids Carnival,Birthday Planner,Kathmandu,18000,0.7848192453384399,1
+3,I need birthday decorations and balloons in Kathmandu.,Structured-only,1,3,Party Planet,Event Decoration,Kathmandu,15000,1.0,1
+3,I need birthday decorations and balloons in Kathmandu.,Structured-only,2,16,Kids Carnival,Birthday Planner,Kathmandu,18000,1.0,1
+3,I need birthday decorations and balloons in Kathmandu.,Structured-only,3,26,Petal Works,Event Decoration,Bhaktapur,18000,0.75,0
+3,I need birthday decorations and balloons in Kathmandu.,Combined-hybrid,1,3,Party Planet,Event Decoration,Kathmandu,15000,0.9229331016540527,1
+3,I need birthday decorations and balloons in Kathmandu.,Combined-hybrid,2,16,Kids Carnival,Birthday Planner,Kathmandu,18000,0.89240962266922,1
+3,I need birthday decorations and balloons in Kathmandu.,Combined-hybrid,3,23,Happy Faces,Birthday Planner,Bhaktapur,12000,0.7747355401515961,0
+4,I want a destination wedding planner in Pokhara.,Semantic-only,1,4,Mountain Moments,Wedding Planner,Pokhara,100000,0.8719077110290527,1
+4,I want a destination wedding planner in Pokhara.,Semantic-only,2,30,Simple Celebrations,Wedding Planner,Kathmandu,35000,0.8443368077278137,0
+4,I want a destination wedding planner in Pokhara.,Semantic-only,3,21,Sunrise Weddings,Wedding Planner,Bhaktapur,55000,0.8435589075088501,0
+4,I want a destination wedding planner in Pokhara.,Structured-only,1,29,Adventure Events,Outdoor Event Planner,Pokhara,50000,1.0,1
+4,I want a destination wedding planner in Pokhara.,Structured-only,2,4,Mountain Moments,Wedding Planner,Pokhara,100000,1.0,1
+4,I want a destination wedding planner in Pokhara.,Structured-only,3,21,Sunrise Weddings,Wedding Planner,Bhaktapur,55000,0.75,0
+4,I want a destination wedding planner in Pokhara.,Combined-hybrid,1,4,Mountain Moments,Wedding Planner,Pokhara,100000,0.9359538555145264,1
+4,I want a destination wedding planner in Pokhara.,Combined-hybrid,2,29,Adventure Events,Outdoor Event Planner,Pokhara,50000,0.8701466023921967,1
+4,I want a destination wedding planner in Pokhara.,Combined-hybrid,3,30,Simple Celebrations,Wedding Planner,Kathmandu,35000,0.7971684038639069,0
+5,I need wedding catering in Kathmandu.,Semantic-only,1,5,Delight Catering,Catering,Kathmandu,30000,0.8872038125991821,1
+5,I need wedding catering in Kathmandu.,Semantic-only,2,1,Everest Events,Wedding Planner,Kathmandu,80000,0.8557209968566895,0
+5,I need wedding catering in Kathmandu.,Semantic-only,3,30,Simple Celebrations,Wedding Planner,Kathmandu,35000,0.8391970992088318,0
+5,I need wedding catering in Kathmandu.,Structured-only,1,5,Delight Catering,Catering,Kathmandu,30000,1.0,1
+5,I need wedding catering in Kathmandu.,Structured-only,2,20,Urban Catering,Catering,Bhaktapur,22000,0.75,0
+5,I need wedding catering in Kathmandu.,Structured-only,3,12,Food Fiesta,Catering,Pokhara,25000,0.75,0
+5,I need wedding catering in Kathmandu.,Combined-hybrid,1,5,Delight Catering,Catering,Kathmandu,30000,0.9436019062995911,1
+5,I need wedding catering in Kathmandu.,Combined-hybrid,2,12,Food Fiesta,Catering,Pokhara,25000,0.7609799802303314,0
+5,I need wedding catering in Kathmandu.,Combined-hybrid,3,20,Urban Catering,Catering,Bhaktapur,22000,0.7571410536766052,0
+6,I need sound and lighting for an event in Kathmandu.,Semantic-only,1,15,Stage Pro,Sound and Lighting,Kathmandu,40000,0.8411404490470886,0
+6,I need sound and lighting for an event in Kathmandu.,Semantic-only,2,25,Light House,Sound and Lighting,Lalitpur,25000,0.7714146375656128,0
+6,I need sound and lighting for an event in Kathmandu.,Semantic-only,3,6,Sound Masters,Sound and Lighting,Bhaktapur,20000,0.7480684518814087,1
+6,I need sound and lighting for an event in Kathmandu.,Structured-only,1,15,Stage Pro,Sound and Lighting,Kathmandu,40000,0.9249999999999999,0
+6,I need sound and lighting for an event in Kathmandu.,Structured-only,2,25,Light House,Sound and Lighting,Lalitpur,25000,0.75,0
+6,I need sound and lighting for an event in Kathmandu.,Structured-only,3,6,Sound Masters,Sound and Lighting,Bhaktapur,20000,0.75,1
+6,I need sound and lighting for an event in Kathmandu.,Combined-hybrid,1,15,Stage Pro,Sound and Lighting,Kathmandu,40000,0.8830702245235442,0
+6,I need sound and lighting for an event in Kathmandu.,Combined-hybrid,2,25,Light House,Sound and Lighting,Lalitpur,25000,0.7607073187828064,0
+6,I need sound and lighting for an event in Kathmandu.,Combined-hybrid,3,6,Sound Masters,Sound and Lighting,Bhaktapur,20000,0.7490342259407043,1
+7,I need floral wedding decorations in Lalitpur.,Semantic-only,1,7,Floral Dreams,Event Decoration,Lalitpur,35000,0.8653455972671509,1
+7,I need floral wedding decorations in Lalitpur.,Semantic-only,2,13,Wedding Bells,Wedding Planner,Lalitpur,70000,0.8357174396514893,0
+7,I need floral wedding decorations in Lalitpur.,Semantic-only,3,21,Sunrise Weddings,Wedding Planner,Bhaktapur,55000,0.8164041042327881,0
+7,I need floral wedding decorations in Lalitpur.,Structured-only,1,7,Floral Dreams,Event Decoration,Lalitpur,35000,1.0,1
+7,I need floral wedding decorations in Lalitpur.,Structured-only,2,26,Petal Works,Event Decoration,Bhaktapur,18000,0.75,0
+7,I need floral wedding decorations in Lalitpur.,Structured-only,3,3,Party Planet,Event Decoration,Kathmandu,15000,0.75,0
+7,I need floral wedding decorations in Lalitpur.,Combined-hybrid,1,7,Floral Dreams,Event Decoration,Lalitpur,35000,0.9326727986335754,1
+7,I need floral wedding decorations in Lalitpur.,Combined-hybrid,2,26,Petal Works,Event Decoration,Bhaktapur,18000,0.7550307512283325,0
+7,I need floral wedding decorations in Lalitpur.,Combined-hybrid,3,18,Royal Decor,Event Decoration,Pokhara,45000,0.752348138888677,0
+8,I need a corporate event planner in Kathmandu.,Semantic-only,1,11,Corporate Connect,Corporate Event Planner,Kathmandu,60000,0.8611145615577698,1
+8,I need a corporate event planner in Kathmandu.,Semantic-only,2,1,Everest Events,Wedding Planner,Kathmandu,80000,0.8306560516357422,0
+8,I need a corporate event planner in Kathmandu.,Semantic-only,3,30,Simple Celebrations,Wedding Planner,Kathmandu,35000,0.814634382724762,0
+8,I need a corporate event planner in Kathmandu.,Structured-only,1,11,Corporate Connect,Corporate Event Planner,Kathmandu,60000,1.0,1
+8,I need a corporate event planner in Kathmandu.,Structured-only,2,19,Meeting Masters,Corporate Event Planner,Lalitpur,35000,0.75,0
+8,I need a corporate event planner in Kathmandu.,Structured-only,3,24,Elite Events,Corporate Event Planner,Pokhara,80000,0.7125,0
+8,I need a corporate event planner in Kathmandu.,Combined-hybrid,1,11,Corporate Connect,Corporate Event Planner,Kathmandu,60000,0.9305572807788849,1
+8,I need a corporate event planner in Kathmandu.,Combined-hybrid,2,19,Meeting Masters,Corporate Event Planner,Lalitpur,35000,0.7794373035430908,0
+8,I need a corporate event planner in Kathmandu.,Combined-hybrid,3,24,Elite Events,Corporate Event Planner,Pokhara,80000,0.7361683964729309,0
+9,I need a traditional wedding venue in Bhaktapur.,Semantic-only,1,27,Heritage Hall,Event Venue,Bhaktapur,60000,0.8489373326301575,1
+9,I need a traditional wedding venue in Bhaktapur.,Semantic-only,2,21,Sunrise Weddings,Wedding Planner,Bhaktapur,55000,0.8386901021003723,0
+9,I need a traditional wedding venue in Bhaktapur.,Semantic-only,3,13,Wedding Bells,Wedding Planner,Lalitpur,70000,0.7935619950294495,0
+9,I need a traditional wedding venue in Bhaktapur.,Structured-only,1,27,Heritage Hall,Event Venue,Bhaktapur,60000,1.0,1
+9,I need a traditional wedding venue in Bhaktapur.,Structured-only,2,17,Green Garden,Event Venue,Lalitpur,90000,0.6833333333333333,0
+9,I need a traditional wedding venue in Bhaktapur.,Structured-only,3,9,Grand Venue,Event Venue,Kathmandu,120000,0.625,0
+9,I need a traditional wedding venue in Bhaktapur.,Combined-hybrid,1,27,Heritage Hall,Event Venue,Bhaktapur,60000,0.9244686663150787,1
+9,I need a traditional wedding venue in Bhaktapur.,Combined-hybrid,2,17,Green Garden,Event Venue,Lalitpur,90000,0.7213558236757914,0
+9,I need a traditional wedding venue in Bhaktapur.,Combined-hybrid,3,9,Grand Venue,Event Venue,Kathmandu,120000,0.7058340907096863,0
+10,I need wedding catering in Lalitpur.,Semantic-only,1,28,Chef Circle,Catering,Lalitpur,40000,0.8418067693710327,1
+10,I need wedding catering in Lalitpur.,Semantic-only,2,13,Wedding Bells,Wedding Planner,Lalitpur,70000,0.8238685131072998,0
+10,I need wedding catering in Lalitpur.,Semantic-only,3,5,Delight Catering,Catering,Kathmandu,30000,0.8134551644325256,0
+10,I need wedding catering in Lalitpur.,Structured-only,1,28,Chef Circle,Catering,Lalitpur,40000,1.0,1
+10,I need wedding catering in Lalitpur.,Structured-only,2,20,Urban Catering,Catering,Bhaktapur,22000,0.75,0
+10,I need wedding catering in Lalitpur.,Structured-only,3,5,Delight Catering,Catering,Kathmandu,30000,0.75,0
+10,I need wedding catering in Lalitpur.,Combined-hybrid,1,28,Chef Circle,Catering,Lalitpur,40000,0.9209033846855164,1
+10,I need wedding catering in Lalitpur.,Combined-hybrid,2,5,Delight Catering,Catering,Kathmandu,30000,0.7817275822162628,0
+10,I need wedding catering in Lalitpur.,Combined-hybrid,3,12,Food Fiesta,Catering,Pokhara,25000,0.7639379799365997,0

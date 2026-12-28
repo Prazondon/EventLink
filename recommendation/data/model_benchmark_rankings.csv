@@ -1,0 +1,46 @@
+model,query,rank,business_id,business_name,similarity_score,is_relevant
+MiniLM-L6,I need a wedding planner in Kathmandu offering decoration and catering.,1,1,Everest Events,0.6289405822753906,1
+MiniLM-L6,I need a wedding planner in Kathmandu offering decoration and catering.,2,5,Delight Catering,0.6087750196456909,1
+MiniLM-L6,I need a wedding planner in Kathmandu offering decoration and catering.,3,3,Party Planet,0.5230677127838135,0
+MiniLM-L6,I want birthday party decorations and balloon arrangements.,1,3,Party Planet,0.5492083430290222,1
+MiniLM-L6,I want birthday party decorations and balloon arrangements.,2,1,Everest Events,0.3625645041465759,0
+MiniLM-L6,I want birthday party decorations and balloon arrangements.,3,5,Delight Catering,0.25522851943969727,0
+MiniLM-L6,I need catering for a corporate event in Kathmandu.,1,5,Delight Catering,0.7366589903831482,1
+MiniLM-L6,I need catering for a corporate event in Kathmandu.,2,1,Everest Events,0.5843279361724854,0
+MiniLM-L6,I need catering for a corporate event in Kathmandu.,3,3,Party Planet,0.5126821994781494,0
+MiniLM-L6,I want an outdoor destination wedding planner in Pokhara.,1,4,Mountain Moments,0.6532106399536133,1
+MiniLM-L6,I want an outdoor destination wedding planner in Pokhara.,2,1,Everest Events,0.5300943851470947,0
+MiniLM-L6,I want an outdoor destination wedding planner in Pokhara.,3,5,Delight Catering,0.42288386821746826,0
+MiniLM-L6,"I need professional sound, stage lighting and DJ services.",1,6,Sound Masters,0.5514439940452576,1
+MiniLM-L6,"I need professional sound, stage lighting and DJ services.",2,5,Delight Catering,0.261719286441803,0
+MiniLM-L6,"I need professional sound, stage lighting and DJ services.",3,2,Pixel Photography,0.2437991201877594,0
+MiniLM-L3,I need a wedding planner in Kathmandu offering decoration and catering.,1,1,Everest Events,0.8047183752059937,1
+MiniLM-L3,I need a wedding planner in Kathmandu offering decoration and catering.,2,5,Delight Catering,0.657034158706665,1
+MiniLM-L3,I need a wedding planner in Kathmandu offering decoration and catering.,3,4,Mountain Moments,0.6232472658157349,0
+MiniLM-L3,I want birthday party decorations and balloon arrangements.,1,3,Party Planet,0.7014700174331665,1
+MiniLM-L3,I want birthday party decorations and balloon arrangements.,2,1,Everest Events,0.4101563096046448,0
+MiniLM-L3,I want birthday party decorations and balloon arrangements.,3,5,Delight Catering,0.3153369426727295,0
+MiniLM-L3,I need catering for a corporate event in Kathmandu.,1,5,Delight Catering,0.7742599248886108,1
+MiniLM-L3,I need catering for a corporate event in Kathmandu.,2,1,Everest Events,0.6300176382064819,0
+MiniLM-L3,I need catering for a corporate event in Kathmandu.,3,3,Party Planet,0.4545460045337677,0
+MiniLM-L3,I want an outdoor destination wedding planner in Pokhara.,1,4,Mountain Moments,0.8058973550796509,1
+MiniLM-L3,I want an outdoor destination wedding planner in Pokhara.,2,1,Everest Events,0.6555019617080688,0
+MiniLM-L3,I want an outdoor destination wedding planner in Pokhara.,3,2,Pixel Photography,0.4514104127883911,0
+MiniLM-L3,"I need professional sound, stage lighting and DJ services.",1,6,Sound Masters,0.7930861711502075,1
+MiniLM-L3,"I need professional sound, stage lighting and DJ services.",2,2,Pixel Photography,0.12014584988355637,0
+MiniLM-L3,"I need professional sound, stage lighting and DJ services.",3,5,Delight Catering,0.11823874711990356,0
+BGE-Small,I need a wedding planner in Kathmandu offering decoration and catering.,1,1,Everest Events,0.8240377902984619,1
+BGE-Small,I need a wedding planner in Kathmandu offering decoration and catering.,2,5,Delight Catering,0.763638436794281,1
+BGE-Small,I need a wedding planner in Kathmandu offering decoration and catering.,3,3,Party Planet,0.6996860504150391,0
+BGE-Small,I want birthday party decorations and balloon arrangements.,1,3,Party Planet,0.7219839096069336,1
+BGE-Small,I want birthday party decorations and balloon arrangements.,2,1,Everest Events,0.5577237606048584,0
+BGE-Small,I want birthday party decorations and balloon arrangements.,3,4,Mountain Moments,0.533748209476471,0
+BGE-Small,I need catering for a corporate event in Kathmandu.,1,5,Delight Catering,0.8298457860946655,1
+BGE-Small,I need catering for a corporate event in Kathmandu.,2,1,Everest Events,0.7551918029785156,0
+BGE-Small,I need catering for a corporate event in Kathmandu.,3,3,Party Planet,0.6802278757095337,0
+BGE-Small,I want an outdoor destination wedding planner in Pokhara.,1,4,Mountain Moments,0.8231808543205261,1
+BGE-Small,I want an outdoor destination wedding planner in Pokhara.,2,1,Everest Events,0.7126843333244324,0
+BGE-Small,I want an outdoor destination wedding planner in Pokhara.,3,5,Delight Catering,0.6248912215232849,0
+BGE-Small,"I need professional sound, stage lighting and DJ services.",1,6,Sound Masters,0.7337197661399841,1
+BGE-Small,"I need professional sound, stage lighting and DJ services.",2,1,Everest Events,0.5203701257705688,0
+BGE-Small,"I need professional sound, stage lighting and DJ services.",3,5,Delight Catering,0.502638041973114,0

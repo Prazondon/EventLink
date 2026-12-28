@@ -1,0 +1,4 @@
+method,precision_at_3,recall_at_3,mrr,ndcg_at_3
+Semantic-only,0.3667,0.95,0.9333,0.9033
+Structured-only,0.4,1.0,0.9333,0.95
+Combined-hybrid,0.4,1.0,0.9333,0.95
